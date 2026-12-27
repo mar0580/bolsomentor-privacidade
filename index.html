@@ -11,7 +11,7 @@ h1{font-size:1.6rem;line-height:1.25}h2{font-size:1.2rem;margin-top:2rem}li{marg
 </head>
 <body>
 <h1>Política de Privacidade do BolsoMentor</h1>
-<p>Em vigor desde 24 de dezembro de 2026.</p>
+<p>Em vigor desde 27 de dezembro de 2026.</p>
 <p>O BolsoMentor é um aplicativo de controle de gastos pessoais. O responsável pelo aplicativo e pelo tratamento dos dados é <strong>Luís Marcelo</strong>. Contato: <a href="mailto:mar0580@gmail.com">mar0580@gmail.com</a>.</p>
 
 <h2>Resumo</h2>
@@ -26,17 +26,20 @@ h1{font-size:1.6rem;line-height:1.25}h2{font-size:1.2rem;margin-top:2rem}li{marg
 <ul>
 <li><strong>Conta Google:</strong> e-mail e nome, para identificar você e separar os dados de cada conta no aparelho. O aplicativo não recebe sua senha.</li>
 <li><strong>Dados financeiros:</strong> gastos (valor, descrição, categoria e data), orçamentos, metas e receita que você informa.</li>
-<li><strong>Câmera:</strong> usada para ler o QR Code de notas fiscais e o código de barras de boletos. O aplicativo não grava nem envia as imagens.</li>
+<li><strong>Câmera:</strong> usada para ler o QR Code e o código de barras de notas fiscais e de boletos. O aplicativo não grava nem envia as imagens.</li>
 <li><strong>Notificações:</strong> usadas para avisar sobre gastos lançados pelo relógio, se você permitir.</li>
 </ul>
 
 <h2>Quando os dados saem do aparelho</h2>
 <h3>Análise por inteligência artificial</h3>
 <p>Quando você pede uma análise, o aplicativo envia os gastos do mês selecionado (valor, descrição, categoria e data) ao nosso servidor, hospedado na Render. O servidor os repassa a um destes serviços: OpenRouter, que usa modelos de outras empresas, ou Google Gemini. Seu nome e seu e-mail não são enviados.</p>
-<p>Nosso servidor não guarda os gastos nem a análise. Ele registra dados técnicos, como o horário, a quantidade de gastos e um código aleatório do pedido. Os serviços de inteligência artificial e de hospedagem seguem as próprias políticas e podem guardar o conteúdo recebido ou usá-lo para melhorar seus modelos. Por isso, não escreva informações sensíveis na descrição dos gastos.</p>
+<p>Ao fazer a análise, nosso servidor não guarda os gastos nem a resposta. Ele registra dados técnicos, como o horário, a quantidade de gastos e um código aleatório do pedido. Os serviços de inteligência artificial e de hospedagem seguem as próprias políticas e podem guardar o conteúdo recebido ou usá-lo para melhorar seus modelos. Por isso, não escreva informações sensíveis na descrição dos gastos.</p>
 <p>A análise é opcional. O restante do aplicativo funciona sem ela. Para retirar sua concordância, saia da conta no aplicativo: o aviso voltará a aparecer antes de um novo envio.</p>
+<h3>Denúncia de uma resposta da inteligência artificial</h3>
+<p>Se você denunciar uma resposta, o aplicativo envia ao nosso servidor o texto dela, que pode citar seus gastos, o motivo e o seu comentário. Seu nome e seu e-mail não são enviados. Guardamos a denúncia em um banco de dados na Supabase enquanto ela for necessária para avaliar e corrigir o problema. Para pedir a exclusão, escreva para o contato desta política com a data e o horário aproximados do envio.</p>
 <h3>Notas fiscais</h3>
-<p>Ao ler o QR Code de uma nota, o aplicativo abre o endereço dela no site da Secretaria da Fazenda (SEFAZ) do estado. Depois, envia o CNPJ da loja à BrasilAPI para descobrir o nome e o ramo da empresa.</p>
+<p>Ao ler ou digitar o código de uma nota, o aplicativo consulta o endereço dela no portal oficial do governo: a Secretaria da Fazenda (SEFAZ) do estado ou os portais nacionais da NF-e e da NFS-e. Ele também envia o CNPJ da loja à BrasilAPI para descobrir o nome e o ramo da empresa.</p>
+<p>Alguns portais pedem uma confirmação de que você não é um robô. Nesse caso, o aplicativo mostra a página oficial para você responder e lê os dados da nota no próprio aparelho. O portal e o serviço de verificação que ele usa (como Google, Cloudflare ou hCaptcha) recebem dados técnicos do acesso, como em qualquer navegador. Os cookies dessa página são apagados quando ela é fechada.</p>
 <h3>Serviços do Google</h3>
 <p>O aplicativo usa serviços do Google para o login, a leitura de códigos e a comunicação com o relógio. Eles podem coletar dados técnicos de uso e desempenho, conforme a <a href="https://policies.google.com/privacy?hl=pt-BR">Política de Privacidade do Google</a>.</p>
 <h3>Relógio</h3>
@@ -57,9 +60,9 @@ h1{font-size:1.6rem;line-height:1.25}h2{font-size:1.2rem;margin-top:2rem}li{marg
 <li>Na tela inicial, toque no menu de três pontos.</li>
 <li>Toque em <strong>Excluir conta e dados</strong> e depois em <strong>Excluir tudo</strong>.</li>
 </ol>
-<p>São apagados imediatamente do aparelho: gastos, orçamentos, metas, receita e os dados da sessão. Isso não pode ser desfeito e não altera sua conta Google.</p>
+<p>São apagados imediatamente do aparelho: gastos, orçamentos, metas, receita e os dados da sessão. Isso não pode ser desfeito e não altera sua conta Google. Denúncias já enviadas não têm identificação, por isso não são apagadas automaticamente.</p>
 <p>Se você usa o aplicativo em mais de um aparelho, repita os passos em cada um. Cópias no backup do Android são controladas por você nas configurações da sua conta Google.</p>
-<p>Se não tiver mais acesso ao aplicativo, escreva para <a href="mailto:mar0580@gmail.com?subject=Excluir%20conta%20do%20BolsoMentor">mar0580@gmail.com</a> com o assunto "Excluir conta do BolsoMentor". Não temos cópia dos seus dados financeiros, mas vamos orientar você.</p>
+<p>Se não tiver mais acesso ao aplicativo, escreva para <a href="mailto:mar0580@gmail.com?subject=Excluir%20conta%20do%20BolsoMentor">mar0580@gmail.com</a> com o assunto "Excluir conta do BolsoMentor". Não temos cópia dos seus dados financeiros, exceto o texto das respostas que você tiver denunciado, e vamos orientar você.</p>
 
 <h2>Seus direitos</h2>
 <p>A Lei Geral de Proteção de Dados (LGPD) garante, entre outros, o direito de confirmar o tratamento, acessar, corrigir e excluir seus dados, pedir informações sobre compartilhamento e retirar o consentimento. Para isso, escreva para <a href="mailto:mar0580@gmail.com">mar0580@gmail.com</a>.</p>
